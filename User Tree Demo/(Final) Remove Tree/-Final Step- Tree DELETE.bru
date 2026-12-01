@@ -1,11 +1,11 @@
 meta {
-  name: -Final Step- Group DELETE
+  name: -Final Step- Tree DELETE
   type: http
   seq: 4
 }
 
 delete {
-  url: {{domain}}/groups/{{groupId}}
+  url: {{domain}}/trees/{{treeId}}
   body: none
   auth: inherit
 }
@@ -15,7 +15,7 @@ headers {
 }
 
 docs {
-  This request deletes the group identified by groupId.
+  This request deletes the user tree identified by treeId.
   
   If this request succeeds the status of the response will be 204 No Content.
 }
